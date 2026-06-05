@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Rafi Athaya Ramadhan</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins',sans-serif;
+        }
+
+        body{
+            background:#f5f7fa;
+            color:#333;
+            line-height:1.6;
+        }
+
+        header{
+            background:linear-gradient(135deg,#0f172a,#2563eb);
+            color:white;
+            text-align:center;
+            padding:80px 20px;
+        }
+
+        header h1{
+            font-size:3rem;
+            margin-bottom:10px;
+        }
+
+        header p{
+            font-size:1.1rem;
+            opacity:0.9;
+        }
+
+        .container{
+            max-width:1100px;
+            margin:auto;
+            padding:40px 20px;
+        }
+
+        .card{
+            background:white;
+            padding:30px;
+            margin-bottom:25px;
+            border-radius:20px;
+            box-shadow:0 10px 25px rgba(0,0,0,0.08);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-5px);
+        }
+
+        h2{
+            color:#2563eb;
+            margin-bottom:15px;
+            border-left:5px solid #2563eb;
+            padding-left:10px;
+        }
+
+        .profile-grid{
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:20px;
+        }
+
+        .info-item{
+            background:#f8fafc;
+            padding:15px;
+            border-radius:12px;
+        }
+
+        .info-item strong{
+            color:#0f172a;
+        }
+
+        .achievement{
+            display:flex;
+            gap:15px;
+            margin-bottom:15px;
+            padding:15px;
+            border-left:4px solid #2563eb;
+            background:#f8fafc;
+            border-radius:10px;
+        }
+
+        .achievement span{
+            font-size:1.5rem;
+        }
+
+        .goal-box{
+            background:linear-gradient(135deg,#2563eb,#1e40af);
+            color:white;
+            padding:25px;
+            border-radius:15px;
+            text-align:center;
+        }
+
+        .goal-box h3{
+            margin-bottom:10px;
+        }
+
+        footer{
+            text-align:center;
+            padding:30px;
+            background:#0f172a;
+            color:white;
+        }
+
+        @media(max-width:768px){
+            .profile-grid{
+                grid-template-columns:1fr;
+            }
+
+            header h1{
+                font-size:2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Rafi Athaya Ramadhan</h1>
+        <p>Siswa SMA • Atlet Renang & Selam • Calon Taruna AKPOL</p>
+    </header>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>Tentang Saya</h2>
+            <p>
+                Halo! Saya <strong>Rafi Athaya Ramadhan</strong>, seorang siswa dari
+                <strong>SMA Prestasi Prima</strong> yang memiliki minat besar di bidang
+                olahraga, khususnya renang dan selam. Saya senang mengembangkan diri,
+                berkompetisi, serta terus mengejar prestasi baik di bidang akademik
+                maupun non-akademik.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Data Pribadi</h2>
+
+            <div class="profile-grid">
+                <div class="info-item">
+                    <strong>Nama Lengkap</strong><br>
+                    Rafi Athaya Ramadhan
+                </div>
+
+                <div class="info-item">
+                    <strong>Pendidikan</strong><br>
+                    SMA Prestasi Prima
+                </div>
+
+                <div class="info-item">
+                    <strong>Alamat</strong><br>
+                    Munjul, Jakarta Timur
+                </div>
+
+                <div class="info-item">
+                    <strong>Hobi</strong><br>
+                    Olahraga & Bermain Game
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Prestasi</h2>
+
+            <div class="achievement">
+                <span>🥇</span>
+                <div>
+                    <strong>Juara 1 KEJURPROV</strong><br>
+                    Cabang olahraga renang/selam tingkat provinsi.
+                </div>
+            </div>
+
+            <div class="achievement">
+                <span>🥈</span>
+                <div>
+                    <strong>Juara 2 KEJURNAS</strong><br>
+                    Cabang olahraga renang/selam tingkat nasional.
+                </div>
+            </div>
+
+            <div class="achievement">
+                <span>🌏</span>
+                <div>
+                    <strong>Peserta POSSI Asia Tenggara Juniors</strong><br>
+                    Mengikuti kejuaraan internasional yang diselenggarakan di
+                    Gelora Bung Karno (GBK), Indonesia.
+                </div>
+            </div>
+
+        </div>
+
+        <div class="card">
+            <h2>Keahlian</h2>
+
+            <ul style="padding-left:20px;">
+                <li>Renang Kompetitif</li>
+                <li>Olahraga Selam</li>
+                <li>Disiplin dan Kerja Sama Tim</li>
+                <li>Manajemen Waktu</li>
+                <li>Kepemimpinan Dasar</li>
+                <li>Komunikasi dan Adaptasi</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Target Masa Depan</h2>
+
+            <div class="goal-box">
+                <h3>Target Tahun 2028</h3>
+                <p>
+                    Menjadi pribadi yang disiplin, berprestasi, dan siap bersaing
+                    untuk masuk <strong>AKPOL</strong> atau melanjutkan pendidikan
+                    tinggi di <strong>UGM</strong> maupun <strong>UNJ</strong>.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        © 2026 | Portfolio Rafi Athaya Ramadhan
+    </footer>
+
+</body>
+</html>
